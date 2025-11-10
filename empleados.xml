@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+  <empleado>
+    <IdEmpleado>1</IdEmpleado>
+    <strNombre>Deivy Patiño</strNombre>
+    <NumDocumento>1034567890</NumDocumento>
+    <StrDireccion>Calle 10 #15-32, Medellín</StrDireccion>
+    <StrTelefono>3105678945</StrTelefono>
+    <StrEmail>deivypr28@gmail.com</StrEmail>
+    <DtmIngreso>2023-02-15T08:30:00</DtmIngreso>
+  </empleado>
+  <empleado>
+    <IdEmpleado>2</IdEmpleado>
+    <strNombre>Laura Gómez</strNombre>
+    <NumDocumento>1035678943</NumDocumento>
+    <StrDireccion>Cra 45 #22-10, Medellín</StrDireccion>
+    <StrTelefono>3201234567</StrTelefono>
+    <StrEmail>laura.gomez@example.com</StrEmail>
+    <DtmIngreso>2023-03-01T09:00:00</DtmIngreso>
+  </empleado>
+  <empleado>
+    <IdEmpleado>3</IdEmpleado>
+    <strNombre>Carlos Pérez</strNombre>
+    <NumDocumento>1036789452</NumDocumento>
+    <StrDireccion>Calle 50 #12-45, Envigado</StrDireccion>
+    <StrTelefono>3112345678</StrTelefono>
+    <StrEmail>carlos.perez@example.com</StrEmail>
+    <DtmIngreso>2023-06-10T10:15:00</DtmIngreso>
+  </empleado>
+  <empleado>
+    <IdEmpleado>4</IdEmpleado>
+    <strNombre>Ana Rodríguez</strNombre>
+    <NumDocumento>1037894521</NumDocumento>
+    <StrDireccion>Av. 80 #30-20, Medellín</StrDireccion>
+    <StrTelefono>3123456789</StrTelefono>
+    <StrEmail>ana.rodriguez@example.com</StrEmail>
+    <DtmIngreso>2023-09-05T08:45:00</DtmIngreso>
+  </empleado>
+  <empleado>
+    <IdEmpleado>5</IdEmpleado>
+    <strNombre>Juan Morales</strNombre>
+    <NumDocumento>1038901234</NumDocumento>
+    <StrDireccion>Calle 22 #5-10, Bello</StrDireccion>
+    <StrTelefono>3134567890</StrTelefono>
+    <StrEmail>juan.morales@example.com</StrEmail>
+    <DtmIngreso>2024-01-12T11:20:00</DtmIngreso>
+  </empleado>
+</empleados>

@@ -1,0 +1,49 @@
+{
+  "empleados": [
+    {
+      "IdEmpleado": 1,
+      "strNombre": "Deivy Patiño",
+      "NumDocumento": 1034567890,
+      "StrDireccion": "Calle 10 #15-32, Medellín",
+      "StrTelefono": "3105678945",
+      "StrEmail": "deivypr28@gmail.com",
+      "DtmIngreso": "2023-02-15T08:30:00"
+    },
+    {
+      "IdEmpleado": 2,
+      "strNombre": "Laura Gómez",
+      "NumDocumento": 1035678943,
+      "StrDireccion": "Cra 45 #22-10, Medellín",
+      "StrTelefono": "3201234567",
+      "StrEmail": "laura.gomez@example.com",
+      "DtmIngreso": "2023-03-01T09:00:00"
+    },
+    {
+      "IdEmpleado": 3,
+      "strNombre": "Carlos Pérez",
+      "NumDocumento": 1036789452,
+      "StrDireccion": "Calle 50 #12-45, Envigado",
+      "StrTelefono": "3112345678",
+      "StrEmail": "carlos.perez@example.com",
+      "DtmIngreso": "2023-06-10T10:15:00"
+    },
+    {
+      "IdEmpleado": 4,
+      "strNombre": "Ana Rodríguez",
+      "NumDocumento": 1037894521,
+      "StrDireccion": "Av. 80 #30-20, Medellín",
+      "StrTelefono": "3123456789",
+      "StrEmail": "ana.rodriguez@example.com",
+      "DtmIngreso": "2023-09-05T08:45:00"
+    },
+    {
+      "IdEmpleado": 5,
+      "strNombre": "Juan Morales",
+      "NumDocumento": 1038901234,
+      "StrDireccion": "Calle 22 #5-10, Bello",
+      "StrTelefono": "3134567890",
+      "StrEmail": "juan.morales@example.com",
+      "DtmIngreso": "2024-01-12T11:20:00"
+    }
+  ]
+}
